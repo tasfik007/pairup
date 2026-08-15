@@ -1,0 +1,47 @@
+# ---- Gradle ----
+.gradle/
+**/build/
+!src/**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---- Kotlin ----
+.kotlin/
+
+# ---- Android ----
+/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- IntelliJ / Android Studio ----
+*.iml
+.idea/
+
+# ---- Kotlin/JS (if ever added) ----
+/kotlin-js-store/
+
+# ---- macOS ----
+.DS_Store
+
+# ---- Xcode / iOS ----
+xcuserdata/
+**/xcuserdata/
+*.xcworkspace/xcshareddata/
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# ---- CocoaPods (when iOS is enabled) ----
+Pods/
+*.xcworkspace
+
+# ---- Claude Code ----
+# Exclude the entire Claude Code project config from version control.
+.claude/
